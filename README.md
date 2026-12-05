@@ -96,6 +96,7 @@ See [Section 7 – Metrics](#7-metrics).
 | Database | Same PostgreSQL instance, **always on** (so that DB cold start does not distort results) |
 | DB connection pool | Same pool size per service in all variants |
 | Messaging | Kafka broker **always on**; same configuration in all runs |
+| Authentication | Disabled (`AUTH_MODE=none`) – authentication overhead is examined in Study 03 |
 | JDK / GraalVM version | *to be pinned* – same Java version for all variants |
 | Framework versions | *to be pinned* in `versions.md` before the first measurement |
 | Load scripts | Identical k6 scripts for all variants |
